@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>티엔 모빌리티</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 로그인 화면 -->
+  <div id="loginScreen" class="fullscreen-modal">
+    <h1>일상을 있는 티엔 모빌리티</h1>
+    <p>경상남도 김해시 봉황동 100,000,000,000,000 아파트 6동 1100 이호에서만 지원됩니다.</p>
+    <input id="userName" type="text" placeholder="이름">
+    <input id="userPhone" type="text" placeholder="전화번호">
+    <p>이 전화번호 및 이름은 사용자가 호출할 때 식별을 위해 사용됩니다.</p>
+    <button id="loginBtn">로그인 완료</button>
+  </div>
+
+  <!-- 홈 화면 -->
+  <div id="homeScreen" class="fullscreen-modal hidden">
+    <h1>티엔 모빌리티</h1>
+    <div id="userInfo"></div>
+    <button class="homeBtn" data-target="taxiModal">택시 호출</button>
+    <button class="homeBtn" data-target="reserveModal">택시 예약</button>
+    <button class="homeBtn" data-target="quickModal">퀵배송</button>
+    <button class="homeBtn" data-target="onsiteModal">현장 발권</button>
+   <button class="homeBtn" data-target="staffModal">직원 문의</button>
+    <button id="logoutBtn">로그아웃</button>
+    <footer id="footerLabel">T 엔 바이 모빌리티 2.0</footer>
+  </div>
+
+  <!-- 택시 호출 모달 -->
+  <div id="taxiModal" class="fullscreen-modal hidden">
+    <button class="closeBtn">닫기</button>
+    <h2>택시 호출</h2>
+    <label for="taxiFrom">출발지</label>
+    <select id="taxiFrom">
+      <option>태윤 고객님 방</option>
+      <option>화장실</option>
+      <option>구루마</option>
+      <option>안방</option>
+      <option>부엌</option>
+      <option>서하 고객님 방</option>
+      <option>신발장</option>
+      <option>점프 트램펄린</option>
+      <option>피아노</option>
+      <option>창고 방</option>
+      <option>매트</option>
+      <option>전화기</option>
+      <option>환풍구</option>
+    </select>
+    <label for="taxiTo">도착지</label>
+    <select id="taxiTo">
+      <option>태윤 고객님 방</option>
+      <option>화장실</option>
+      <option>구루마</option>
+      <option>안방</option>
+      <option>부엌</option>
+      <option>서하 고객님 방</option> <option>신발장</option>
+      <option>점프 트램펄린</option>
+      <option>피아노</option>
+      <option>창고 방</option>
+      <option>매트</option>
+      <option>전화기</option>
+      <option>환풍구</option>
+    </select>
+    <input id="taxiNote" type="text" placeholder="필요 시 요구사항">
+    <button class="confirmBtn" data-type="taxi">택시 호출하기</button>
+  </div>
+
+  <!-- 택시 예약 모달 -->
+  <div id="reserveModal" class="fullscreen-modal hidden">
+    <button class="closeBtn">닫기</button>
+    <h2>택시 예약 호출</h2>
+    <input id="reserveTime" type="datetime-local">
+    <label for="reserveFrom">출발지</label>
+    <select id="reserveFrom">
+      <option>태윤 고객님 방</option>
+      <option>화장실</option>
+      <option>구루마</option>
+      <option>안방</option>
+      <option>부엌</option>
+      <option>서하 고객님 방</option>
+      <option>신발장</option>
+      <option>점프 트램펄린</option>
+      <option>피아노</option>
+      <option>창고 방</option>
+      <option>매트</option>
+      <option>전화기</option>
+      <option>환풍구</option>
+    </select>
+    <label for="reserveTo">도착지</label>
+    <select id="reserveTo">
+      <option>태윤 고객님 방</option>
+      <option>화장실</option>
+      <option>구루마</option>
+      <option>안방</option>
+      <option>부엌</option>
+      <option>서하 고객님 방</option>
+      <option>신발장</option>
+      <option>점프 트램펄린</option>
+      <option>피아노</option>
+      <option>창고 방</option>
+      <option>매트</option>
+      <option>전화기</option>
+      <option>환풍구</option>
+    </select>
+    <input id="reserveNote" type="text" placeholder="필요 시 요구사항">
+    <button class="confirmBtn" data-type="reserve">택시 예약하기</button>
+  </div>
+
+  <!-- 퀵배송 모달 -->
+  <div id="quickModal" class="fullscreen-modal hidden">
+    <button class="closeBtn">닫기</button>
+    <h2>퀵배송</h2>
+    <input id="quickItem" type="text" placeholder="배달 물품">
+    <label for="quickFrom">출발지</label>
+    <select id="quickFrom">
+      <option>태윤 고객님 방</option>
+      <option>화장실</option>
+      <option>구루마</option>
+      <option>안방</option>
+      <option>부엌</option>
+      <option>서하 고객님 방</option>
+      <option>신발장</option>
+      <option>점프 트램펄린</option>
+      <option>피아노</option>
+      <option>창고 방</option>
+      <option>매트</option>
+      <option>전화기</option>
+      <option>환풍구</option>
+    </select>
+    <label for="quickTo">도착지</label>
+    <select id="quickTo">
+      <option>태윤 고객님 방</option>
+      <option>화장실</option>
+      <option>구루마</option>
+      <option>안방</option>
+      <option>부엌</option>
+      <option>서하 고객님 방</option>
+      <option>신발장</option>
+      <option>점프 트램펄린</option>
+      <option>피아노</option>
+      <option>창고 방</option>
+      <option>매트</option>
+      <option>전화기</option>
+      <option>환풍구</option>
+    </select>
+    <input id="quickNote" type="text" placeholder="필요 시 요구사항">
+    <button class="confirmBtn" data-type="quick">퀵배송 호출하기</button>
+  </div>
+
+  <!-- 현장 발권 모달 -->
+  <div id="onsiteModal" class="fullscreen-modal hidden">
+    <button class="closeBtn">닫기</button>
+    <h2>현장 발권</h2>
+    <button class="confirmBtn" data-type="onsite">발권하기</button> </div>
+
+  <!-- 직원 문의 모달 -->
+  <div id="staffModal" class="fullscreen-modal hidden">
+    <button class="closeBtn">닫기</button>
+    <h2>직원 문의</h2>
+    <textarea id="staffNote" placeholder="문의 내용"></textarea>
+    <button class="confirmBtn" data-type="staff">제출</button>
+  </div>
+
+  <!-- 오디오 -->
+  <audio id="notificationAudio" preload="auto">
+    <source src="1.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
